@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Lookout</title>
+  <meta name="description" content="Lookout Privacy Policy (draft, pending attorney review).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="wordmark" href="index.html"><span class="dot" aria-hidden="true"></span>Lookout</a>
+      <nav class="site-nav">
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <span class="draft-badge">Draft — Pending Attorney Review
+      <small>This document is a draft for review and is not legal advice. A licensed privacy attorney (CIPP/E + CIPP/US or equivalent) must review and finalize it before launch. Placeholders appear in [brackets].</small>
+    </span>
+
+    <h1>Lookout — Privacy Policy (DRAFT — GLOBAL)</h1>
+    <p class="meta">Last drafted 2026-06-10. Supersedes the US-centric draft of 2026-06-01.<br>
+    <strong>Effective date:</strong> [DATE] · <strong>Controller:</strong> [LEGAL ENTITY], [REGISTERED ADDRESS] · <strong>Contact:</strong> [privacy@lookout.app]</p>
+
+    <hr>
+
+    <h2 id="s1">1. Who we are &amp; how this policy works</h2>
+
+    <p>1.1. Lookout is a dashcam app: it records driving video on your device, and — on paid plans — backs up the clips you save (&ldquo;Saved Clips&rdquo;) to secure cloud storage.</p>
+
+    <p>1.2. <strong>Roles.</strong> For your <strong>account data, payments, diagnostics, and ad data</strong>, Lookout is the <strong>controller</strong> (we decide how and why it is processed). For the <strong>footage you capture and choose to back up</strong>, <strong>you</strong> decide what to record and keep — Lookout acts as a <strong>processor / service provider</strong> storing it on your instructions. In some jurisdictions, capturing identifiable people in public means <strong>you</strong> have data-protection obligations of your own (the GDPR &ldquo;household exemption&rdquo; can fall away once footage leaves purely personal use) — see &sect;12.</p>
+
+    <p>1.3. This one policy applies worldwide; region-specific rights are in &sect;11.</p>
+
+    <h2 id="s2">2. What we collect</h2>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Details</th><th>Source</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account</strong></td>
+            <td>Email address; password (<strong>cryptographically hashed by our auth provider, Supabase — never stored or readable in plaintext</strong>); session tokens (JWT); account settings; consent and Terms-acceptance records (with timestamps); age confirmation</td>
+            <td>You</td>
+          </tr>
+          <tr>
+            <td><strong>Saved Clips</strong> (paid tiers)</td>
+            <td>The incident/locked/flagged video clips you choose to back up, including any audio you enabled and embedded metadata (timestamp, GPS, speed). <strong>We never upload your continuous local recording loop.</strong></td>
+            <td>You / the App at your instruction</td>
+          </tr>
+          <tr>
+            <td><strong>Location, speed &amp; motion</strong></td>
+            <td>GPS coordinates, speed, and accelerometer/G-sensor readings — used for the on-screen readout, crash detection, clip metadata, and (paid) maps. Processed on-device; leaves your device only inside Saved Clips metadata you back up.</td>
+            <td>Your device, with OS location permission</td>
+          </tr>
+          <tr>
+            <td><strong>Device &amp; diagnostics</strong></td>
+            <td>Device model, OS version, app version, crash reports (Sentry), privacy-respecting product analytics (PostHog)</td>
+            <td>Your device</td>
+          </tr>
+          <tr>
+            <td><strong>Payments</strong></td>
+            <td>Handled by Stripe, Apple, or Google. We receive subscription status and transaction identifiers — <strong>never full card numbers.</strong></td>
+            <td>Payment provider</td>
+          </tr>
+          <tr>
+            <td><strong>Advertising data (free tier only)</strong></td>
+            <td>The ad SDK (e.g., Google AdMob) may process device identifiers and coarse signals to serve and measure banner ads on menu screens, subject to your consent choices (&sect;6).</td>
+            <td>Ad SDK, per your consent</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>We do not collect data from data brokers, do not track you across other companies' apps or sites, and the App itself contains <strong>no ad-tracking SDK or IDFA-based tracking outside the ad SDK on the free tier</strong>.</p>
+
+    <h2 id="s3">3. What we do NOT do — ever</h2>
+
+    <ul>
+      <li><strong>No biometric processing.</strong> No facial recognition, face detection, face matching, or any biometric identification — on-device or server-side. Video is stored as raw footage and is never processed to identify individuals.</li>
+      <li><strong>No selling of personal data</strong>, and no &ldquo;sharing&rdquo; for cross-context behavioral advertising as defined by US state laws, beyond the consented ad serving described in &sect;6.</li>
+      <li><strong>No use of your footage</strong> for AI training, advertising, or anything other than storing it and giving it back to you.</li>
+      <li><strong>No plaintext passwords</strong> — hashing is handled by the auth provider; our staff cannot read your password.</li>
+    </ul>
+
+    <h2 id="s4">4. Why we process your data (purposes &amp; GDPR lawful bases)</h2>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Purpose</th><th>Data</th><th>Lawful basis (GDPR / UK GDPR)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Provide the app, accounts, cloud backup, support</td>
+            <td>Account, Saved Clips, diagnostics</td>
+            <td><strong>Contract</strong> (Art. 6(1)(b))</td>
+          </tr>
+          <tr>
+            <td>Audio recording capability</td>
+            <td>Audio in Footage</td>
+            <td><strong>Consent</strong> (Art. 6(1)(a)) — off by default</td>
+          </tr>
+          <tr>
+            <td>Crash detection, speed display, maps</td>
+            <td>Location/motion (on-device)</td>
+            <td><strong>Contract</strong>; cloud copies at your instruction</td>
+          </tr>
+          <tr>
+            <td>Banner ads on the free tier</td>
+            <td>Ad data</td>
+            <td><strong>Consent</strong> (Art. 6(1)(a)) where required (EEA/UK/CH via TCF); legitimate interest only where lawful for non-personalized ads</td>
+          </tr>
+          <tr>
+            <td>Security, fraud and abuse prevention, rate limiting</td>
+            <td>Account, diagnostics</td>
+            <td><strong>Legitimate interests</strong> (Art. 6(1)(f))</td>
+          </tr>
+          <tr>
+            <td>Crash logs &amp; product analytics</td>
+            <td>Diagnostics</td>
+            <td><strong>Legitimate interests</strong>, with privacy-respecting tooling; consent where local law requires</td>
+          </tr>
+          <tr>
+            <td>Tax, accounting, legal compliance, responding to lawful requests</td>
+            <td>Account, transactions</td>
+            <td><strong>Legal obligation</strong> (Art. 6(1)(c))</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>We do not use your data for automated decisions with legal or similarly significant effects.</p>
+
+    <h2 id="s5">5. Advertising on the free tier</h2>
+
+    <p>5.1. Free-tier users see small banner ads on menu screens only, served by a third-party network (e.g., Google AdMob).</p>
+
+    <p>5.2. <strong>Consent.</strong> Where required (EEA, UK, Switzerland and similar regimes), we ask for your consent <strong>before</strong> any ad personalization or ad-related storage/access on your device, using an IAB <strong>TCF</strong>-registered consent management platform. You can refuse (you'll get non-personalized ads or, where required, none), and change your choice anytime in <strong>Settings &rarr; Privacy &rarr; Ad choices</strong>. In US states with opt-out rights, you can opt out of targeted advertising there too, and we honor <strong>Global Privacy Control</strong> signals.</p>
+
+    <p>5.3. Paid plans contain <strong>no ads</strong> and no ad SDK activity.</p>
+
+    <h2 id="s6">6. Security</h2>
+
+    <ul>
+      <li><strong>In transit:</strong> TLS 1.2+ (1.3 preferred). <strong>At rest:</strong> AES-256 (Cloudflare R2 native encryption).</li>
+      <li><strong>Access:</strong> per-user isolation (row-level security), signed/expiring URLs — only you can access your clips; staff access is restricted, logged, and need-based.</li>
+      <li><strong>Auth:</strong> passwords hashed by Supabase Auth; short-lived JWTs with refresh rotation.</li>
+      <li><strong>Region pinning:</strong> Saved Clips of EEA/UK users are stored in <strong>EU-region infrastructure</strong>.</li>
+    </ul>
+
+    <p>No system is 100% secure; see &sect;15 for what happens if something goes wrong.</p>
+
+    <h2 id="s7">7. How long we keep it (retention)</h2>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Data</th><th>Retention</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Continuous recording loop</td>
+            <td>Your device only; overwritten per your settings — never uploaded</td>
+          </tr>
+          <tr>
+            <td>Saved Clips (cloud)</td>
+            <td>Until you delete them or your chosen auto-delete age rule removes them ([7/30/90] days, your choice). Locked/incident clips are never auto-deleted by age rules.</td>
+          </tr>
+          <tr>
+            <td>Account data</td>
+            <td>Life of the account</td>
+          </tr>
+          <tr>
+            <td>Consent &amp; Terms-acceptance records</td>
+            <td>Life of account + [3] years (legal defense / auto-renewal rules)</td>
+          </tr>
+          <tr>
+            <td>Payment/transaction records</td>
+            <td>As required by tax &amp; accounting law (typically [6&ndash;10] years)</td>
+          </tr>
+          <tr>
+            <td>Crash logs / analytics</td>
+            <td>[90 days / 12 months]</td>
+          </tr>
+          <tr>
+            <td>After account deletion</td>
+            <td>Full erasure of cloud clips + account record within <strong>30 days</strong>; backups purge within [35] days</td>
+          </tr>
+          <tr>
+            <td>After subscription ends</td>
+            <td>Cloud clips downloadable for [30] days, then deleted</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="s8">8. Who we share data with (sub-processors &amp; recipients)</h2>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Provider</th><th>Role</th><th>Location/notes</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Supabase</strong></td>
+            <td>Authentication, database (clip metadata, account)</td>
+            <td>[EU/US region per deployment]</td>
+          </tr>
+          <tr>
+            <td><strong>Cloudflare (R2)</strong></td>
+            <td>Cloud clip storage + CDN</td>
+            <td>EU region pinning for EEA/UK users</td>
+          </tr>
+          <tr>
+            <td><strong>Stripe</strong></td>
+            <td>Web payments</td>
+            <td>Global PSP</td>
+          </tr>
+          <tr>
+            <td><strong>Apple / Google</strong></td>
+            <td>In-app purchases, app distribution, push notifications</td>
+            <td>Per platform</td>
+          </tr>
+          <tr>
+            <td><strong>Ad network (e.g., Google AdMob)</strong></td>
+            <td>Free-tier banner ads</td>
+            <td>Consent-gated (&sect;5)</td>
+          </tr>
+          <tr>
+            <td><strong>Sentry</strong></td>
+            <td>Crash reporting</td>
+            <td>Privacy-configured</td>
+          </tr>
+          <tr>
+            <td><strong>PostHog</strong></td>
+            <td>Product analytics</td>
+            <td>Privacy-respecting configuration, no ad tracking</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>We also disclose data when the law compels it (&sect;14), and in a merger/acquisition with notice to you. Full current sub-processor list + data-processing agreements: [URL / available on request]. We sign DPAs (with SCCs where needed) with every sub-processor.</p>
+
+    <h2 id="s9">9. International data transfers</h2>
+
+    <p>We operate globally; your data may be processed outside your country. Where data leaves the EEA/UK/Switzerland, we use recognized safeguards: <strong>EU Standard Contractual Clauses (SCCs)</strong>, the <strong>UK IDTA/Addendum</strong>, the Swiss equivalent, and — where a provider is certified — the <strong>EU&ndash;US Data Privacy Framework</strong>. Similar mechanisms are used for other jurisdictions with transfer rules (e.g., Brazil LGPD transfer bases, Japan APPI requirements). Copies of safeguards: [privacy@lookout.app].</p>
+
+    <h2 id="s10">10. Your choices &amp; controls (everyone, everywhere)</h2>
+
+    <p>Regardless of where you live, you can: access and export your data; correct account info; delete clips or your whole account <strong>in-app</strong> (Settings &rarr; Account &rarr; Delete Account &amp; Data — deletion cascades to all cloud data); switch audio on/off (off by default); control ad personalization (&sect;5); and disable location in OS settings (core recording features need it to function fully).</p>
+
+    <h2 id="s11">11. Your legal rights by region</h2>
+
+    <p>We honor the rights below; grouped by regime. To exercise any of them: in-app controls first, or [privacy@lookout.app]. We respond within the legally required window (e.g., GDPR 1 month, CCPA 45 days, LGPD 15 days for access). We will verify your identity and will not discriminate against you for exercising rights. If we refuse, we explain why and how to appeal.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>If you live in&hellip;</th><th>Your rights include</th><th>Regulator you can complain to</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>EEA / UK / Switzerland</strong> (GDPR, UK GDPR, FADP)</td>
+            <td>Access, rectification, erasure, restriction, portability, objection (incl. to legitimate-interest processing), withdraw consent anytime (e.g., audio, ads) without affecting prior processing</td>
+            <td>Your national supervisory authority (e.g., ICO in the UK); list at edpb.europa.eu</td>
+          </tr>
+          <tr>
+            <td><strong>United States</strong> (California CCPA/CPRA + other state laws)</td>
+            <td>Know/access, delete, correct, portability, opt out of &ldquo;sale&rdquo;/&ldquo;sharing&rdquo;/targeted ads (we honor <strong>GPC</strong>), limit sensitive-data use, no discrimination</td>
+            <td>State AG / California Privacy Protection Agency</td>
+          </tr>
+          <tr>
+            <td><strong>Brazil</strong> (LGPD)</td>
+            <td>Confirmation, access, correction, anonymization/deletion, portability, information about sharing, review of automated decisions, withdraw consent</td>
+            <td>ANPD</td>
+          </tr>
+          <tr>
+            <td><strong>Canada</strong> (PIPEDA + provincial)</td>
+            <td>Access, correction, withdraw consent, complaint</td>
+            <td>Office of the Privacy Commissioner of Canada</td>
+          </tr>
+          <tr>
+            <td><strong>Australia</strong> (Privacy Act / APPs)</td>
+            <td>Access, correction, complaint; anonymity/pseudonymity options where practicable</td>
+            <td>OAIC</td>
+          </tr>
+          <tr>
+            <td><strong>Japan</strong> (APPI)</td>
+            <td>Disclosure, correction, cessation of use, cessation of third-party provision</td>
+            <td>PPC</td>
+          </tr>
+          <tr>
+            <td><strong>Everywhere else</strong></td>
+            <td>We extend access, correction, and deletion to <strong>all users worldwide</strong> as a baseline</td>
+            <td>Your local data-protection authority, if any</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>EU/UK specifics:</strong> our EU representative (GDPR Art. 27) is [NAME/ADDRESS]; UK representative: [NAME/ADDRESS]; Data Protection Officer (if appointed): [DPO CONTACT]. We have completed a <strong>Data Protection Impact Assessment</strong> for cloud storage of public-space video [REF], and maintain a Record of Processing (Art. 30).</p>
+
+    <h2 id="s12">12. Recording other people — your responsibilities</h2>
+
+    <p>Footage may capture other people, vehicles, and license plates. <strong>You are responsible</strong> for complying with the recording, privacy, and dashcam laws of every place you drive. Some countries restrict dashcams or limit retention or publication of footage; many jurisdictions require <strong>all parties' consent</strong> for audio. Once you upload or publish footage of identifiable people, privacy laws may treat <strong>you</strong> as responsible for that footage. Audio is OFF by default and enabled only with your explicit consent. See <a href="terms.html#s4">Terms &sect;4</a>.</p>
+
+    <h2 id="s13">13. Children</h2>
+
+    <p>Lookout is rated <strong>17+</strong> and is for licensed drivers. <strong>We do not offer child accounts.</strong> Sign-up uses a neutral age gate; we do not knowingly collect personal data from anyone under 13 (US COPPA) or under the applicable digital-consent age in their country (13&ndash;16 in EEA states under GDPR Art. 8). If we learn we hold a child's account data, we delete it. Parents/guardians: [privacy@lookout.app].</p>
+
+    <h2 id="s14">14. Government &amp; law-enforcement requests</h2>
+
+    <p>We disclose data only in response to <strong>valid legal process</strong> (warrant, subpoena, court order, or local equivalent), we challenge overbroad demands, we produce the <strong>minimum</strong> required, and — <strong>where legally permitted</strong> — we notify you before disclosure. Because clips are stored in the cloud, they may be reachable by lawful demands in jurisdictions where we or our providers operate (e.g., US CLOUD Act). Public <strong>Law Enforcement Guidelines</strong>: [URL]. We aim to publish a periodic transparency report.</p>
+
+    <h2 id="s15">15. Data breaches</h2>
+
+    <p>If a breach affects your personal data we will: notify the competent authority within the legally required window (<strong>72 hours</strong> under GDPR/UK GDPR; ANPD under LGPD &ldquo;within a reasonable time&rdquo;; OAIC under Australia's NDB scheme &ldquo;as soon as practicable&rdquo;; state-law windows in the US, e.g., 30 days for California residents); notify <strong>you</strong> without undue delay when the breach is likely to put you at risk; and tell you what happened, what data was involved, and what we are doing about it. Our internal response target is 72 hours regardless of jurisdiction.</p>
+
+    <h2 id="s16">16. Changes to this policy</h2>
+
+    <p>We will notify you of material changes (in-app and/or email) before they take effect and update the effective date. Where a change requires fresh consent under your local law, we will ask for it.</p>
+
+    <h2 id="s17">17. Contact</h2>
+
+    <ul>
+      <li>Privacy requests &amp; questions: [privacy@lookout.app]</li>
+      <li>Controller: [LEGAL ENTITY], [ADDRESS]</li>
+      <li>EU representative: [NAME/ADDRESS] · UK representative: [NAME/ADDRESS] · DPO: [IF APPOINTED]</li>
+      <li>You may also complain to your local data-protection authority at any time (see &sect;11).</li>
+    </ul>
+
+    <hr>
+
+    <p class="footnote">DRAFT — attorney review required before publishing. Counsel to confirm: DPO necessity, Art. 27 reps, DPIA sign-off, LGPD / APPI local-representative requirements, ad-consent CMP choice, and US state-law sensitive-data treatment of precise geolocation.</p>
+
+    <footer class="site-footer">
+      <p>Lookout · <a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></p>
+    </footer>
+  </div>
+</body>
+</html>
