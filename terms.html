@@ -8,17 +8,47 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0E0F12">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-  <div class="page">
-    <header class="site-header">
-      <a class="wordmark" href="index.html"><span class="dot" aria-hidden="true"></span>Lookout</a>
-      <nav class="site-nav">
-        <a href="terms.html">Terms</a>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="wordmark" href="index.html" aria-label="Lookout home">
+        <svg class="mark" viewBox="0 0 120 120" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lookout">
+          <path d="M16 60 Q38 42 60 60 Q38 78 16 60 Z" fill="#EAF6FA"/>
+          <circle cx="38" cy="60" r="9" fill="#0E0F12"/>
+          <circle cx="33" cy="54.5" r="2.6" fill="#FFFFFF" opacity="0.85"/>
+          <circle class="rec-ring" cx="82" cy="60" r="21" fill="none" stroke="#FF3B30" stroke-width="2" opacity="0.25"/>
+          <path d="M60 60 Q82 42 104 60 Q82 78 60 60 Z" fill="#EAF6FA"/>
+          <circle class="rec-eye" cx="82" cy="60" r="9" fill="#FF3B30"/>
+          <circle cx="77" cy="54.5" r="2.6" fill="#FFFFFF" opacity="0.9"/>
+        </svg>
+        <span class="wordmark__text">Lookout</span>
+      </a>
+      <nav class="site-nav" aria-label="Legal navigation">
+        <a href="terms.html" aria-current="page">Terms</a>
         <a href="privacy.html">Privacy</a>
+        <a class="nav-home" href="index.html">Back to app</a>
       </nav>
-    </header>
+    </div>
+  </header>
+
+  <div class="doc">
+    <aside class="toc--desktop" aria-label="Table of contents">
+      <div class="toc">
+        <p class="toc__title">Contents</p>
+        <nav data-toc="desktop" aria-label="Sections"></nav>
+      </div>
+    </aside>
+
+    <main class="article" id="content">
+    <details class="toc--mobile">
+      <summary>Contents</summary>
+      <nav data-toc="mobile" aria-label="Sections"></nav>
+    </details>
 
     <span class="draft-badge">Draft — Pending Attorney Review
       <small>This document is a draft for review and is not legal advice. A licensed attorney must review and finalize it before launch. Placeholders appear in [brackets].</small>
@@ -194,9 +224,16 @@
 
     <p class="footnote">DRAFT — attorney review required before publishing. Jurisdiction-specific riders (e.g., Germany AGB review, France Hamon/Chatel cancellation, Korea/Japan e-commerce notices) to be confirmed by counsel per launch market.</p>
 
-    <footer class="site-footer">
-      <p>Lookout · <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></p>
-    </footer>
+      <footer class="site-footer">
+        <p>Lookout · <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></p>
+      </footer>
+    </main>
   </div>
+
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M8 3L3.5 7.5M8 3L12.5 7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="legal.js?v=2" defer></script>
 </body>
 </html>

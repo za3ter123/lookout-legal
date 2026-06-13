@@ -5,20 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lookout — Legal</title>
   <meta name="description" content="Lookout legal pages: Terms of Service and Privacy Policy.">
+  <meta name="theme-color" content="#0E0F12">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <main class="landing">
-    <span class="wordmark"><span class="dot" aria-hidden="true"></span>Lookout</span>
-    <p class="tagline">The witness in your pocket.</p>
-    <nav class="landing-links" aria-label="Legal documents">
-      <a href="terms.html">Terms of Service</a>
-      <a href="privacy.html">Privacy Policy</a>
+    <div class="landing__bloom" aria-hidden="true"></div>
+    <div class="landing__vignette" aria-hidden="true"></div>
+    <div class="landing__grain" aria-hidden="true"></div>
+
+    <svg class="mark landing__mark" viewBox="0 0 120 120" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lookout">
+      <path d="M16 60 Q38 42 60 60 Q38 78 16 60 Z" fill="#EAF6FA"/>
+      <circle cx="38" cy="60" r="9" fill="#0E0F12"/>
+      <circle cx="33" cy="54.5" r="2.6" fill="#FFFFFF" opacity="0.85"/>
+      <circle class="rec-ring" cx="82" cy="60" r="21" fill="none" stroke="#FF3B30" stroke-width="2" opacity="0.25"/>
+      <path d="M60 60 Q82 42 104 60 Q82 78 60 60 Z" fill="#EAF6FA"/>
+      <circle class="rec-eye" cx="82" cy="60" r="9" fill="#FF3B30"/>
+      <circle cx="77" cy="54.5" r="2.6" fill="#FFFFFF" opacity="0.9"/>
+    </svg>
+
+    <h1 class="landing__title">Lookout</h1>
+    <p class="landing__tagline">The witness in your pocket.</p>
+
+    <nav class="landing__cards" aria-label="Legal documents">
+      <a class="card" href="terms.html">
+        <span class="card__arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="card__label">Terms of Service</span>
+        <span class="card__sub">The rules for using Lookout, billing, and your responsibilities.</span>
+      </a>
+      <a class="card" href="privacy.html">
+        <span class="card__arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="card__label">Privacy Policy</span>
+        <span class="card__sub">What we collect, what we never do, and your rights by region.</span>
+      </a>
     </nav>
+
     <span class="draft-badge">Draft — Pending Attorney Review</span>
+
+    <footer class="landing__footer">
+      <span>© Lookout</span>
+      <span class="priv">Your recording stays on your device. Nothing leaves it unless you choose to back it up.</span>
+    </footer>
   </main>
 </body>
 </html>
